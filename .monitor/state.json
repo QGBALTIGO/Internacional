@@ -5,21 +5,18 @@
       "id": "aos-fatos",
       "name": "Aos Fatos",
       "url": "https://www.aosfatos.org/noticias/feed/",
-      "checkedAt": "2026-12-07T01:16:58.794568Z",
-      "status": "error",
-      "itemCount": 0,
-      "matchedCount": 0,
-      "note": "Coleta indisponível (HTTPError); itens anteriores preservados",
-      "state": "retry",
-      "lastSuccessfulCheckAt": "2026-12-06T19:11:35.553367Z",
-      "startedAt": "2026-12-07T01:16:58.794568Z",
-      "lastAttemptAt": "2026-12-07T01:16:58.794568Z",
-      "consecutiveFailures": 1,
-      "lastError": {
-        "at": "2026-12-07T01:16:58.794568Z",
-        "type": "HTTPError"
-      },
-      "nextAttemptAt": "2026-12-07T01:31:58.794568Z",
+      "checkedAt": "2026-12-07T09:56:12.849270Z",
+      "status": "ok",
+      "itemCount": 20,
+      "matchedCount": 2,
+      "note": "2 publicações relacionadas nesta consulta",
+      "state": "waiting",
+      "lastSuccessfulCheckAt": "2026-12-07T09:56:12.849270Z",
+      "startedAt": "2026-12-07T09:56:12.849270Z",
+      "lastAttemptAt": "2026-12-07T09:56:12.849270Z",
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "nextAttemptAt": "2026-12-07T10:56:12.849270Z",
       "errorType": "HTTPError",
       "httpStatus": 404
     },
@@ -27,127 +24,133 @@
       "id": "lupa",
       "name": "Lupa",
       "url": "https://www.agencialupa.org/feed/",
-      "checkedAt": "2026-12-07T01:16:58.794568Z",
+      "checkedAt": "2026-12-07T09:56:12.849270Z",
       "status": "ok",
       "itemCount": 10,
       "matchedCount": 0,
       "note": "0 publicações relacionadas nesta consulta",
       "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-07T01:16:58.794568Z",
-      "startedAt": "2026-12-07T01:16:58.794568Z",
-      "lastAttemptAt": "2026-12-07T01:16:58.794568Z",
+      "lastSuccessfulCheckAt": "2026-12-07T09:56:12.849270Z",
+      "startedAt": "2026-12-07T09:56:12.849270Z",
+      "lastAttemptAt": "2026-12-07T09:56:12.849270Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "nextAttemptAt": "2026-12-07T02:16:58.794568Z"
+      "nextAttemptAt": "2026-12-07T10:56:12.849270Z"
     },
     "senado-noticias": {
       "id": "senado-noticias",
       "name": "Senado Notícias",
       "url": "https://www12.senado.leg.br/noticias/atom.xml",
-      "checkedAt": "2026-12-07T01:16:58.794568Z",
-      "status": "ok",
-      "itemCount": 15,
+      "checkedAt": "2026-12-07T09:56:12.849270Z",
+      "status": "error",
+      "itemCount": 0,
       "matchedCount": 0,
-      "note": "0 publicações relacionadas nesta consulta",
-      "state": "waiting",
+      "note": "Coleta indisponível (URLError); itens anteriores preservados",
+      "state": "retry",
       "lastSuccessfulCheckAt": "2026-12-07T01:16:58.794568Z",
-      "startedAt": "2026-12-07T01:16:58.794568Z",
-      "lastAttemptAt": "2026-12-07T01:16:58.794568Z",
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "nextAttemptAt": "2026-12-07T02:16:58.794568Z",
+      "startedAt": "2026-12-07T09:56:12.849270Z",
+      "lastAttemptAt": "2026-12-07T09:56:12.849270Z",
+      "consecutiveFailures": 1,
+      "lastError": {
+        "at": "2026-12-07T09:56:12.849270Z",
+        "type": "URLError"
+      },
+      "nextAttemptAt": "2026-12-07T10:11:12.849270Z",
       "errorType": "URLError"
     },
     "senado-verifica": {
       "id": "senado-verifica",
       "name": "Senado Verifica, podcast",
       "url": "https://www12.senado.leg.br/radio/1/senado-verifica/podcast.xml",
-      "checkedAt": "2026-12-07T01:16:58.794568Z",
-      "status": "ok",
-      "itemCount": 73,
+      "checkedAt": "2026-12-07T09:56:12.849270Z",
+      "status": "error",
+      "itemCount": 0,
       "matchedCount": 0,
-      "note": "0 publicações relacionadas nesta consulta",
-      "state": "waiting",
+      "note": "Coleta indisponível (URLError); itens anteriores preservados",
+      "state": "retry",
       "lastSuccessfulCheckAt": "2026-12-07T01:16:58.794568Z",
-      "startedAt": "2026-12-07T01:16:58.794568Z",
-      "lastAttemptAt": "2026-12-07T01:16:58.794568Z",
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "nextAttemptAt": "2026-12-07T02:16:58.794568Z",
+      "startedAt": "2026-12-07T09:56:12.849270Z",
+      "lastAttemptAt": "2026-12-07T09:56:12.849270Z",
+      "consecutiveFailures": 1,
+      "lastError": {
+        "at": "2026-12-07T09:56:12.849270Z",
+        "type": "URLError"
+      },
+      "nextAttemptAt": "2026-12-07T10:11:12.849270Z",
       "errorType": "URLError"
     },
     "tse": {
       "id": "tse",
       "name": "Tribunal Superior Eleitoral",
       "url": "https://www.tse.jus.br/rss",
-      "checkedAt": "2026-12-06T19:11:35.553367Z",
+      "checkedAt": "2026-12-07T09:56:12.849270Z",
       "status": "error",
       "itemCount": 0,
       "matchedCount": 0,
       "note": "Coleta indisponível (HTTPError); itens anteriores preservados",
       "state": "retry",
       "lastSuccessfulCheckAt": null,
-      "startedAt": "2026-12-06T19:11:35.553367Z",
+      "startedAt": "2026-12-07T09:56:12.849270Z",
       "errorType": "HTTPError",
       "httpStatus": 403,
-      "lastAttemptAt": "2026-12-06T19:11:35.553367Z",
-      "consecutiveFailures": 90,
+      "lastAttemptAt": "2026-12-07T09:56:12.849270Z",
+      "consecutiveFailures": 91,
       "lastError": {
-        "at": "2026-12-06T19:11:35.553367Z",
+        "at": "2026-12-07T09:56:12.849270Z",
         "type": "HTTPError"
       },
-      "nextAttemptAt": "2026-12-07T03:11:35.553367Z"
+      "nextAttemptAt": "2026-12-07T17:56:12.849270Z"
     },
     "agencia-brasil-ultimas": {
       "id": "agencia-brasil-ultimas",
       "name": "Agência Brasil, últimas notícias",
       "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
-      "checkedAt": "2026-12-07T01:16:58.794568Z",
+      "checkedAt": "2026-12-07T09:56:12.849270Z",
       "status": "ok",
       "itemCount": 10,
       "matchedCount": 0,
       "note": "0 publicações relacionadas nesta consulta",
       "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-07T01:16:58.794568Z",
-      "startedAt": "2026-12-07T01:16:58.794568Z",
-      "lastAttemptAt": "2026-12-07T01:16:58.794568Z",
+      "lastSuccessfulCheckAt": "2026-12-07T09:56:12.849270Z",
+      "startedAt": "2026-12-07T09:56:12.849270Z",
+      "lastAttemptAt": "2026-12-07T09:56:12.849270Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "nextAttemptAt": "2026-12-07T02:16:58.794568Z"
+      "nextAttemptAt": "2026-12-07T10:56:12.849270Z"
     },
     "agencia-brasil-politica": {
       "id": "agencia-brasil-politica",
       "name": "Agência Brasil, política",
       "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
-      "checkedAt": "2026-12-07T01:16:58.794568Z",
+      "checkedAt": "2026-12-07T09:56:12.849270Z",
       "status": "ok",
       "itemCount": 10,
       "matchedCount": 1,
       "note": "1 publicações relacionadas nesta consulta",
       "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-07T01:16:58.794568Z",
-      "startedAt": "2026-12-07T01:16:58.794568Z",
-      "lastAttemptAt": "2026-12-07T01:16:58.794568Z",
+      "lastSuccessfulCheckAt": "2026-12-07T09:56:12.849270Z",
+      "startedAt": "2026-12-07T09:56:12.849270Z",
+      "lastAttemptAt": "2026-12-07T09:56:12.849270Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "nextAttemptAt": "2026-12-07T02:16:58.794568Z"
+      "nextAttemptAt": "2026-12-07T10:56:12.849270Z"
     },
     "agencia-brasil-justica": {
       "id": "agencia-brasil-justica",
       "name": "Agência Brasil, justiça",
       "url": "https://agenciabrasil.ebc.com.br/rss/justica/feed.xml",
-      "checkedAt": "2026-12-07T01:16:58.794568Z",
+      "checkedAt": "2026-12-07T09:56:12.849270Z",
       "status": "ok",
       "itemCount": 10,
       "matchedCount": 0,
       "note": "0 publicações relacionadas nesta consulta",
       "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-07T01:16:58.794568Z",
-      "startedAt": "2026-12-07T01:16:58.794568Z",
-      "lastAttemptAt": "2026-12-07T01:16:58.794568Z",
+      "lastSuccessfulCheckAt": "2026-12-07T09:56:12.849270Z",
+      "startedAt": "2026-12-07T09:56:12.849270Z",
+      "lastAttemptAt": "2026-12-07T09:56:12.849270Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "nextAttemptAt": "2026-12-07T02:16:58.794568Z"
+      "nextAttemptAt": "2026-12-07T10:56:12.849270Z"
     }
   },
   "items": {
@@ -3681,7 +3684,7 @@
       "editorialState": "coletado",
       "contentAccess": "metadados do feed; artigo não examinado",
       "firstCollectedAt": "2026-12-02T09:30:29.900433Z",
-      "lastSeenAt": "2026-12-06T19:11:35.553367Z",
+      "lastSeenAt": "2026-12-07T09:56:12.849270Z",
       "sourceIds": [
         "aos-fatos"
       ]
@@ -3702,7 +3705,7 @@
       "editorialState": "coletado",
       "contentAccess": "metadados do feed; artigo não examinado",
       "firstCollectedAt": "2026-12-02T09:30:29.900433Z",
-      "lastSeenAt": "2026-12-06T19:11:35.553367Z",
+      "lastSeenAt": "2026-12-07T09:56:12.849270Z",
       "sourceIds": [
         "aos-fatos"
       ]
@@ -3722,7 +3725,7 @@
       "editorialState": "coletado",
       "contentAccess": "metadados do feed; artigo não examinado",
       "firstCollectedAt": "2026-12-04T23:28:53.112286Z",
-      "lastSeenAt": "2026-12-07T01:16:58.794568Z",
+      "lastSeenAt": "2026-12-07T09:56:12.849270Z",
       "sourceIds": [
         "agencia-brasil-politica",
         "agencia-brasil-ultimas"
@@ -3730,22 +3733,6 @@
     }
   },
   "runs": [
-    {
-      "at": "2026-10-31T18:55:48.710529Z",
-      "attemptedSources": 8,
-      "successfulSources": 6,
-      "failedSources": 2,
-      "newMaterials": 4,
-      "execution": {
-        "provider": "GitHub Actions",
-        "id": "41231520246",
-        "url": "https://github.com/QGBALTIGO/Internacional/actions/runs/41231520246",
-        "event": "schedule",
-        "attempt": "1",
-        "startedAt": "2026-10-31T18:55:48.710529Z",
-        "note": "Registro de execução iniciado pelo worker; conferir conclusão no provedor."
-      }
-    },
     {
       "at": "2026-10-31T22:24:47.305282Z",
       "attemptedSources": 7,
@@ -5649,6 +5636,22 @@
         "startedAt": "2026-12-07T01:16:58.794568Z",
         "note": "Registro de execução iniciado pelo worker; conferir conclusão no provedor."
       }
+    },
+    {
+      "at": "2026-12-07T09:56:12.849270Z",
+      "attemptedSources": 8,
+      "successfulSources": 5,
+      "failedSources": 3,
+      "newMaterials": 0,
+      "execution": {
+        "provider": "GitHub Actions",
+        "id": "47794987516",
+        "url": "https://github.com/QGBALTIGO/Internacional/actions/runs/47794987516",
+        "event": "schedule",
+        "attempt": "1",
+        "startedAt": "2026-12-07T09:56:12.849270Z",
+        "note": "Registro de execução iniciado pelo worker; conferir conclusão no provedor."
+      }
     }
   ],
   "daily": {
@@ -5962,11 +5965,11 @@
     },
     "2026-12-07": {
       "newMaterials": 0,
-      "successfulCollections": 6,
-      "failedCollections": 1,
+      "successfulCollections": 11,
+      "failedCollections": 4,
       "editorialReviews": 0,
       "corrections": 0
     }
   },
-  "updatedAt": "2026-12-07T01:16:58.794568Z"
+  "updatedAt": "2026-12-07T09:56:12.849270Z"
 }
