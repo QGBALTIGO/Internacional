@@ -5,21 +5,21 @@
       "id": "aos-fatos",
       "name": "Aos Fatos",
       "url": "https://www.aosfatos.org/noticias/feed/",
-      "checkedAt": "2026-12-27T08:39:35.685616Z",
+      "checkedAt": "2026-12-27T15:43:19.943599Z",
       "status": "error",
       "itemCount": 0,
       "matchedCount": 0,
       "note": "Coleta indisponível (HTTPError); itens anteriores preservados",
       "state": "retry",
       "lastSuccessfulCheckAt": "2026-12-26T22:43:57.830125Z",
-      "startedAt": "2026-12-27T08:39:35.685616Z",
-      "lastAttemptAt": "2026-12-27T08:39:35.685616Z",
-      "consecutiveFailures": 2,
+      "startedAt": "2026-12-27T15:43:19.943599Z",
+      "lastAttemptAt": "2026-12-27T15:43:19.943599Z",
+      "consecutiveFailures": 3,
       "lastError": {
-        "at": "2026-12-27T08:39:35.685616Z",
+        "at": "2026-12-27T15:43:19.943599Z",
         "type": "HTTPError"
       },
-      "nextAttemptAt": "2026-12-27T09:09:35.685616Z",
+      "nextAttemptAt": "2026-12-27T16:43:19.943599Z",
       "errorType": "HTTPError",
       "httpStatus": 404
     },
@@ -27,53 +27,53 @@
       "id": "lupa",
       "name": "Lupa",
       "url": "https://www.agencialupa.org/feed/",
-      "checkedAt": "2026-12-27T08:39:35.685616Z",
+      "checkedAt": "2026-12-27T15:43:19.943599Z",
       "status": "ok",
       "itemCount": 10,
       "matchedCount": 0,
       "note": "0 publicações relacionadas nesta consulta",
       "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-27T08:39:35.685616Z",
-      "startedAt": "2026-12-27T08:39:35.685616Z",
-      "lastAttemptAt": "2026-12-27T08:39:35.685616Z",
+      "lastSuccessfulCheckAt": "2026-12-27T15:43:19.943599Z",
+      "startedAt": "2026-12-27T15:43:19.943599Z",
+      "lastAttemptAt": "2026-12-27T15:43:19.943599Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "nextAttemptAt": "2026-12-27T09:39:35.685616Z"
+      "nextAttemptAt": "2026-12-27T16:43:19.943599Z"
     },
     "senado-noticias": {
       "id": "senado-noticias",
       "name": "Senado Notícias",
       "url": "https://www12.senado.leg.br/noticias/atom.xml",
-      "checkedAt": "2026-12-27T08:39:35.685616Z",
+      "checkedAt": "2026-12-27T15:43:19.943599Z",
       "status": "ok",
       "itemCount": 15,
       "matchedCount": 0,
       "note": "0 publicações relacionadas nesta consulta",
       "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-27T08:39:35.685616Z",
-      "startedAt": "2026-12-27T08:39:35.685616Z",
-      "lastAttemptAt": "2026-12-27T08:39:35.685616Z",
+      "lastSuccessfulCheckAt": "2026-12-27T15:43:19.943599Z",
+      "startedAt": "2026-12-27T15:43:19.943599Z",
+      "lastAttemptAt": "2026-12-27T15:43:19.943599Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "nextAttemptAt": "2026-12-27T09:39:35.685616Z",
+      "nextAttemptAt": "2026-12-27T16:43:19.943599Z",
       "errorType": "URLError"
     },
     "senado-verifica": {
       "id": "senado-verifica",
       "name": "Senado Verifica, podcast",
       "url": "https://www12.senado.leg.br/radio/1/senado-verifica/podcast.xml",
-      "checkedAt": "2026-12-27T08:39:35.685616Z",
+      "checkedAt": "2026-12-27T15:43:19.943599Z",
       "status": "ok",
       "itemCount": 75,
       "matchedCount": 0,
       "note": "0 publicações relacionadas nesta consulta",
       "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-27T08:39:35.685616Z",
-      "startedAt": "2026-12-27T08:39:35.685616Z",
-      "lastAttemptAt": "2026-12-27T08:39:35.685616Z",
+      "lastSuccessfulCheckAt": "2026-12-27T15:43:19.943599Z",
+      "startedAt": "2026-12-27T15:43:19.943599Z",
+      "lastAttemptAt": "2026-12-27T15:43:19.943599Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "nextAttemptAt": "2026-12-27T09:39:35.685616Z",
+      "nextAttemptAt": "2026-12-27T16:43:19.943599Z",
       "errorType": "URLError"
     },
     "tse": {
@@ -102,52 +102,52 @@
       "id": "agencia-brasil-ultimas",
       "name": "Agência Brasil, últimas notícias",
       "url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
-      "checkedAt": "2026-12-27T08:39:35.685616Z",
-      "status": "ok",
-      "itemCount": 10,
-      "matchedCount": 0,
-      "note": "0 publicações relacionadas nesta consulta",
-      "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-27T08:39:35.685616Z",
-      "startedAt": "2026-12-27T08:39:35.685616Z",
-      "lastAttemptAt": "2026-12-27T08:39:35.685616Z",
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "nextAttemptAt": "2026-12-27T09:39:35.685616Z"
-    },
-    "agencia-brasil-politica": {
-      "id": "agencia-brasil-politica",
-      "name": "Agência Brasil, política",
-      "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
-      "checkedAt": "2026-12-27T08:39:35.685616Z",
-      "status": "ok",
-      "itemCount": 10,
-      "matchedCount": 0,
-      "note": "0 publicações relacionadas nesta consulta",
-      "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-27T08:39:35.685616Z",
-      "startedAt": "2026-12-27T08:39:35.685616Z",
-      "lastAttemptAt": "2026-12-27T08:39:35.685616Z",
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "nextAttemptAt": "2026-12-27T09:39:35.685616Z"
-    },
-    "agencia-brasil-justica": {
-      "id": "agencia-brasil-justica",
-      "name": "Agência Brasil, justiça",
-      "url": "https://agenciabrasil.ebc.com.br/rss/justica/feed.xml",
-      "checkedAt": "2026-12-27T08:39:35.685616Z",
+      "checkedAt": "2026-12-27T15:43:19.943599Z",
       "status": "ok",
       "itemCount": 10,
       "matchedCount": 1,
       "note": "1 publicações relacionadas nesta consulta",
       "state": "waiting",
-      "lastSuccessfulCheckAt": "2026-12-27T08:39:35.685616Z",
-      "startedAt": "2026-12-27T08:39:35.685616Z",
-      "lastAttemptAt": "2026-12-27T08:39:35.685616Z",
+      "lastSuccessfulCheckAt": "2026-12-27T15:43:19.943599Z",
+      "startedAt": "2026-12-27T15:43:19.943599Z",
+      "lastAttemptAt": "2026-12-27T15:43:19.943599Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "nextAttemptAt": "2026-12-27T09:39:35.685616Z"
+      "nextAttemptAt": "2026-12-27T16:43:19.943599Z"
+    },
+    "agencia-brasil-politica": {
+      "id": "agencia-brasil-politica",
+      "name": "Agência Brasil, política",
+      "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+      "checkedAt": "2026-12-27T15:43:19.943599Z",
+      "status": "ok",
+      "itemCount": 10,
+      "matchedCount": 0,
+      "note": "0 publicações relacionadas nesta consulta",
+      "state": "waiting",
+      "lastSuccessfulCheckAt": "2026-12-27T15:43:19.943599Z",
+      "startedAt": "2026-12-27T15:43:19.943599Z",
+      "lastAttemptAt": "2026-12-27T15:43:19.943599Z",
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "nextAttemptAt": "2026-12-27T16:43:19.943599Z"
+    },
+    "agencia-brasil-justica": {
+      "id": "agencia-brasil-justica",
+      "name": "Agência Brasil, justiça",
+      "url": "https://agenciabrasil.ebc.com.br/rss/justica/feed.xml",
+      "checkedAt": "2026-12-27T15:43:19.943599Z",
+      "status": "ok",
+      "itemCount": 10,
+      "matchedCount": 2,
+      "note": "2 publicações relacionadas nesta consulta",
+      "state": "waiting",
+      "lastSuccessfulCheckAt": "2026-12-27T15:43:19.943599Z",
+      "startedAt": "2026-12-27T15:43:19.943599Z",
+      "lastAttemptAt": "2026-12-27T15:43:19.943599Z",
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "nextAttemptAt": "2026-12-27T16:43:19.943599Z"
     }
   },
   "items": {
@@ -3946,7 +3946,7 @@
       "editorialState": "coletado",
       "contentAccess": "metadados do feed; artigo não examinado",
       "firstCollectedAt": "2026-12-23T22:17:19.872051Z",
-      "lastSeenAt": "2026-12-27T08:39:35.685616Z",
+      "lastSeenAt": "2026-12-27T15:43:19.943599Z",
       "sourceIds": [
         "agencia-brasil-justica"
       ]
@@ -3992,25 +3992,30 @@
       "sourceIds": [
         "aos-fatos"
       ]
+    },
+    "2cc62bb1e5ad209b3397de3fbb7499f76511e77e9cb06bb4a2a4732f6dc8f347": {
+      "id": "news-2cc62bb1e5ad209b",
+      "title": "PF prende advogado investigado por incitar atentado contra Lula",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+      "publisher": "Agência Brasil, justiça",
+      "publishedAt": "2026-12-27T13:17:00Z",
+      "people": [
+        "flavio"
+      ],
+      "kind": "news",
+      "sourceId": "agencia-brasil-justica",
+      "collectedAt": "2026-12-27T15:43:19.943599Z",
+      "editorialState": "coletado",
+      "contentAccess": "metadados do feed; artigo não examinado",
+      "firstCollectedAt": "2026-12-27T15:43:19.943599Z",
+      "lastSeenAt": "2026-12-27T15:43:19.943599Z",
+      "sourceIds": [
+        "agencia-brasil-justica",
+        "agencia-brasil-ultimas"
+      ]
     }
   },
   "runs": [
-    {
-      "at": "2026-11-17T17:35:06.775001Z",
-      "attemptedSources": 8,
-      "successfulSources": 7,
-      "failedSources": 1,
-      "newMaterials": 0,
-      "execution": {
-        "provider": "GitHub Actions",
-        "id": "44138576728",
-        "url": "https://github.com/QGBALTIGO/Internacional/actions/runs/44138576728",
-        "event": "schedule",
-        "attempt": "1",
-        "startedAt": "2026-11-17T17:35:06.775001Z",
-        "note": "Registro de execução iniciado pelo worker; conferir conclusão no provedor."
-      }
-    },
     {
       "at": "2026-11-17T23:56:19.190405Z",
       "attemptedSources": 7,
@@ -5914,6 +5919,22 @@
         "startedAt": "2026-12-27T08:39:35.685616Z",
         "note": "Registro de execução iniciado pelo worker; conferir conclusão no provedor."
       }
+    },
+    {
+      "at": "2026-12-27T15:43:19.943599Z",
+      "attemptedSources": 7,
+      "successfulSources": 6,
+      "failedSources": 1,
+      "newMaterials": 1,
+      "execution": {
+        "provider": "GitHub Actions",
+        "id": "52132087513",
+        "url": "https://github.com/QGBALTIGO/Internacional/actions/runs/52132087513",
+        "event": "schedule",
+        "attempt": "1",
+        "startedAt": "2026-12-27T15:43:19.943599Z",
+        "note": "Registro de execução iniciado pelo worker; conferir conclusão no provedor."
+      }
     }
   ],
   "daily": {
@@ -6366,12 +6387,12 @@
       "corrections": 0
     },
     "2026-12-27": {
-      "newMaterials": 0,
-      "successfulCollections": 12,
-      "failedCollections": 3,
+      "newMaterials": 1,
+      "successfulCollections": 18,
+      "failedCollections": 4,
       "editorialReviews": 0,
       "corrections": 0
     }
   },
-  "updatedAt": "2026-12-27T08:39:35.685616Z"
+  "updatedAt": "2026-12-27T15:43:19.943599Z"
 }
